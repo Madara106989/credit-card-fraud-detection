@@ -8,13 +8,9 @@ The objective is to identify fraud transactions while minimizing missed fraud ca
 
 ---
 
-
-## Dataset
 ## Dataset
 
-Dataset Source:
-
-https://www.kaggle.com/datasets/mlg-ulb/creditcardfraud
+Dataset Source: https://www.kaggle.com/datasets/mlg-ulb/creditcardfraud
 
 The dataset is not included in this repository due to its size and licensing considerations.
 
@@ -92,7 +88,6 @@ This configuration provided the best balance between model performance and train
 
 ---
 
-## Results
 
 ## Results
 
